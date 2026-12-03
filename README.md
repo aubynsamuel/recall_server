@@ -24,6 +24,10 @@ Both routes require `X-API-Key` and are limited to 120 requests per minute per c
 
 Events are unique per `(user_id, event_id)`. Local deletions are not sent by this version and therefore do not remove remote rows.
 
+## Event viewer
+
+Open the server's root URL (for example, `http://localhost:3000/`) to enter a user ID and view its backed-up events. The ID is submitted in the form body, not added to the URL. Anyone who knows a user ID can view that user's events, so keep it private. The viewer does not expose the API key.
+
 ## Deployment and security
 
 Deploy behind HTTPS and use a PostgreSQL connection string with TLS. Use a high-entropy API key and keep database credentials on the server. The key embedded in an Android build can be extracted, so it is only a basic shared request gate, not proof of a genuine app. Treat the user ID as sensitive because it grants access to that user's remote events. Neither value nor event contents should be logged. The built-in in-memory rate limit is per instance and resets on restart; retain infrastructure-level rate limiting for a multi-instance public deployment.
