@@ -99,6 +99,7 @@ export function renderEventViewer({
 <body>
   <main>
     <header><span class="eyebrow">Recall · personal archive</span><h1>Your saved events</h1><p>Enter the user ID used by Recall to view its backed-up events.</p></header>
+    <p>Samuel Aubyn</p>
     <form action="/viewer" method="post">
       <label for="userId">User ID</label>
       <input id="userId" name="userId" type="text" value="${safeUserId}" maxlength="200" autocomplete="off" required>
