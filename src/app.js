@@ -14,6 +14,8 @@ export function createApp({ pool, apiKey }) {
 
   app.use("/", createViewerRouter({ pool }));
 
+  app.get("/health", (_req, res) => res.send({ status: "alive" }));
+
   app.use((error, _req, res, _next) => {
     if (error?.type === "entity.too.large")
       return res.status(413).send("Request body too large");
