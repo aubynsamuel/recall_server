@@ -18,6 +18,7 @@ export function createEventsRouter({ pool, apiKey }) {
         req.body.userId,
         req.body.events
       );
+      console.log(req.body.events.length, " saved to database");
       return res.json({ accepted });
     } catch (cause) {
       console.error("Event batch upsert failed", cause?.code ?? "unknown");

@@ -65,7 +65,7 @@ export function renderEventViewer({
   <meta name="robots" content="noindex,nofollow">
   <title>Recall — Event backup viewer</title>
   <style>
-    :root { color-scheme: light; --ink:#22251f; --muted:#74786f; --paper:#f6f5ef; --card:#fffefa; --line:#e6e4da; --accent:#476b52; }
+    :root { color-scheme: dark; --ink:#e8e9e3; --muted:#a2a79f; --paper:#111411; --card:#191d19; --line:#2d342e; --accent:#9bc5a2; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
     main { width:min(100% - 32px,720px); margin:0 auto; padding:clamp(36px,8vw,76px) 0; }
@@ -77,13 +77,13 @@ export function renderEventViewer({
     form,.event,.empty,.notice { border:1px solid var(--line); border-radius:16px; background:var(--card); }
     form { padding:clamp(20px,5vw,30px); }
     label { display:block; margin-bottom:8px; font-weight:650; }
-    input { width:100%; min-height:48px; padding:11px 13px; border:1px solid #d5d6cd; border-radius:9px; background:white; color:var(--ink); font:inherit; }
-    input:focus-visible,button:focus-visible { outline:3px solid #a9c5ae; outline-offset:2px; }
+    input { width:100%; min-height:48px; padding:11px 13px; border:1px solid #424a42; border-radius:9px; background:#101310; color:var(--ink); font:inherit; }
+    input:focus-visible,button:focus-visible { outline:3px solid #86ad8e; outline-offset:2px; }
     .hint { margin:8px 0 18px; font-size:.9rem; }
-    button { min-height:46px; padding:10px 18px; border:0; border-radius:9px; background:var(--accent); color:white; font:inherit; font-weight:650; cursor:pointer; }
-    button:hover { background:#365641; }
+    button { min-height:46px; padding:10px 18px; border:0; border-radius:9px; background:#83ad8b; color:#111711; font:inherit; font-weight:700; cursor:pointer; }
+    button:hover { background:#a0c6a6; }
     .notice,.empty { margin-top:20px; padding:20px 24px; }
-    .notice { border-color:#ead7bd; background:#fff9ef; }
+    .notice { border-color:#594735; background:#282219; }
     .empty h2 { margin:0 0 8px; font-size:1.4rem; }
     .empty p { margin:0; }
     .results { margin-top:34px; }
@@ -92,7 +92,7 @@ export function renderEventViewer({
     time { color:var(--muted); font-size:.85rem; }
     .event p { margin:8px 0 0; white-space:pre-wrap; }
     .tags { display:flex; flex-wrap:wrap; gap:7px; margin:14px 0 0; padding:0; list-style:none; }
-    .tags li { padding:3px 10px; border-radius:999px; background:#edf1e9; color:#435d47; font-size:.82rem; }
+    .tags li { padding:3px 10px; border-radius:999px; background:#26332a; color:#b9d5bd; font-size:.82rem; }
     footer { margin-top:28px; color:var(--muted); font-size:.82rem; }
   </style>
 </head>
